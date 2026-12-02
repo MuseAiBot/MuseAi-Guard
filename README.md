@@ -1,5 +1,13 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Guard&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Guard banner" />
+
+
+## Screenshots
+
+![MuseAi Guard ask first](assets/promo-ask-first.png)
+
+![MuseAi Guard default deny](assets/promo-default-deny.png)
+
 # MuseAi-Guard
 > Muse Guard — a cage for your AI agent, built after one went rogue: a complete rebuild on the MSP-1 setup protocol.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
