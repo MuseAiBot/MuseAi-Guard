@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Guard&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Guard banner" />
 
 
 ## Screenshots
@@ -14,6 +13,12 @@
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
+
+## Diagrams
+
+![Propose, approve, execute — the cage](images/architecture.png)
+![What the caged agent can and cannot touch](images/agent-can-cannot.png)
+![The ten non-negotiable rules](images/ten-rules.png)
 ---
 
 # Muse Guard
