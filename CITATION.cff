@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Guard
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse Guard — a cage for your AI agent, built after one went rogue: a complete rebuild on the MSP-1 setup protocol."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Guard"
+url: "https://museaibot.github.io/MuseAi-Guard/"
+license: MIT
+keywords:
+  - guard
+  - muse-ai
+  - museaibot
