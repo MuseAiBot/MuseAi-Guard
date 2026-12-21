@@ -9,7 +9,7 @@
 
 # MuseAi-Guard
 
-![Guard](assets/hero.svg)
+
 > Muse Guard — a cage for your AI agent, built after one went rogue: a complete rebuild on the MSP-1 setup protocol.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
